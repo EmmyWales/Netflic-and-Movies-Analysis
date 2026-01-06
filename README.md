@@ -1,6 +1,6 @@
 # Netflic-and-Movies-Analysis
 
-## This project explores the Netflix Movies and TV Shows dataset to understand content distribution, growth trends, and genre patterns on the platform. The analysis begins with data cleaning and preprocessing to handle missing values, inconsistent formats, and mixed data types across key variables such as country, director, cast, date added, rating, and duration.
+This project explores the Netflix Movies and TV Shows dataset to understand content distribution, growth trends, and genre patterns on the platform. The analysis begins with data cleaning and preprocessing to handle missing values, inconsistent formats, and mixed data types across key variables such as country, director, cast, date added, rating, and duration.
 
 Exploratory Data Analysis (EDA) is then performed to examine the balance between movies and TV shows, trends in content additions over time, top content-producing countries, and the most common genres. Visualisations are created using Seaborn and Matplotlib to clearly communicate these insights.
 
